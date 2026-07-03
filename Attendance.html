@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Attendance</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .top-bar input {
+            padding: 8px;
+            font-size: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background: #007bff;
+            color: #fff;
+        }
+
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .present {
+            color: green;
+            font-weight: bold;
+        }
+
+        .absent {
+            color: red;
+            font-weight: bold;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .btn-present {
+            background: #28a745;
+            color: #fff;
+        }
+
+        .btn-absent {
+            background: #dc3545;
+            color: #fff;
+        }
+
+        .save-btn {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .save-btn:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Admin Attendance Panel</h2>
+
+    <div class="top-bar">
+        <div>
+            <label><strong>Date:</strong></label>
+            <input type="date" id="attendanceDate">
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Intern ID</th>
+                <th>Name</th>
+                <th>Attendance</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>harshil</td>
+                <td id="status1">-</td>
+                <td>
+                    <button class="btn btn-present" onclick="markPresent(1)">Present</button>
+                    <button class="btn btn-absent" onclick="markAbsent(1)">Absent</button>
+                </td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>jeel</td>
+                <td id="status2">-</td>
+                <td>
+                    <button class="btn btn-present" onclick="markPresent(2)">Present</button>
+                    <button class="btn btn-absent" onclick="markAbsent(2)">Absent</button>
+                </td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>pratik</td>
+                <td id="status3">-</td>
+                <td>
+                    <button class="btn btn-present" onclick="markPresent(3)">Present</button>
+                    <button class="btn btn-absent" onclick="markAbsent(3)">Absent</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <button class="save-btn" onclick="saveAttendance()">Save Attendance</button>
+</div>
+
+<script>
+    function markPresent(id) {
+        const status = document.getElementById("status" + id);
+        status.textContent = "Present";
+        status.className = "present";
+    }
+
+    function markAbsent(id) {
+        const status = document.getElementById("status" + id);
+        status.textContent = "Absent";
+        status.className = "absent";
+    }
+
+    function saveAttendance() {
+        alert("Attendance saved successfully!");
+    }
+</script>
+
+</body>
+</html>

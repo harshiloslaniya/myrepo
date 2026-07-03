@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Intern Access Dashboard</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+        background-color: #eef2f7;
+    }
+
+    /* Header */
+    .header {
+        background-color: #1f4c7a;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    /* Dashboard grid */
+    .dashboard {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+        padding: 40px;
+    }
+
+    /* Card */
+    .card {
+        background: white;
+        border-radius: 12px;
+        padding: 30px 20px;
+        text-align: center;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    .icon {
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+
+    .title {
+        font-size: 20px;
+        font-weight: bold;
+        color: #1f4c7a;
+        margin-bottom: 10px;
+    }
+
+    .desc {
+        font-size: 14px;
+        color: #555;
+    }
+
+    /* Footer */
+    .footer {
+        background-color: #1f4c7a;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    Intern Access Dashboard
+</div>
+
+<div class="dashboard">
+
+    <div class="card">
+        <div class="icon">📋</div>
+        <div class="title">Assigned Tasks</div>
+        <div class="desc">View all tasks assigned by admin</div>
+    </div>
+
+    <div class="card">
+        <div class="icon">📤</div>
+        <div class="title">Submit Task</div>
+        <div class="desc">Upload your completed tasks</div>
+    </div>
+
+    <div class="card">
+        <div class="icon">✅</div>
+        <div class="title">Task Status</div>
+        <div class="desc">Check approval or pending status</div>
+    </div>
+
+    <div class="card">
+        <div class="icon">🗓️</div>
+        <div class="title">Attendance</div>
+        <div class="desc">View your attendance record</div>
+    </div>
+
+    <div class="card">
+        <div class="icon">🎓</div>
+        <div class="title">Certificate</div>
+        <div class="desc">Download internship certificate</div>
+    </div>
+
+    <div class="card">
+        <div class="icon">👤</div>
+        <div class="title">My Profile</div>
+        <div class="desc">View & update personal details</div>
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2025 Intern Management System
+</div>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Task Reviews</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #2c3e50;
+            color: white;
+        }
+
+        tr:hover {
+            background: #f1f1f1;
+        }
+
+        select, textarea {
+            width: 100%;
+            padding: 6px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+            height: 60px;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            background: #3498db;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+
+        .status-approved {
+            color: green;
+            font-weight: bold;
+        }
+
+        .status-rejected {
+            color: red;
+            font-weight: bold;
+        }
+
+        .status-pending {
+            color: orange;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Task Reviews (Admin Panel)</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Intern ID</th>
+                <th>Intern Name</th>
+                <th>Task Title</th>
+                <th>Submission Link</th>
+                <th>Current Status</th>
+                <th>Review Status</th>
+                <th>Admin Remarks</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>INT001</td>
+                <td>Rahul Sharma</td>
+                <td>Portfolio Website</td>
+                <td>
+                    <a href="#" target="_blank">View</a>
+                </td>
+                <td class="status-pending">Pending</td>
+                <td>
+                    <select>
+                        <option>Pending</option>
+                        <option>Approved</option>
+                        <option>Rejected</option>
+                    </select>
+                </td>
+                <td>
+                    <textarea placeholder="Enter remarks"></textarea>
+                </td>
+                <td>
+                    <button class="btn">Submit</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>INT002</td>
+                <td>Ananya Patel</td>
+                <td>Login Page Design</td>
+                <td>
+                    <a href="#" target="_blank">View</a>
+                </td>
+                <td class="status-approved">Approved</td>
+                <td>
+                    <select>
+                        <option>Approved</option>
+                        <option>Pending</option>
+                        <option>Rejected</option>
+                    </select>
+                </td>
+                <td>
+                    <textarea placeholder="Well done"></textarea>
+                </td>
+                <td>
+                    <button class="btn">Update</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>INT003</td>
+                <td>Vikram Singh</td>
+                <td>Attendance Module</td>
+                <td>
+                    <a href="#" target="_blank">View</a>
+                </td>
+                <td class="status-rejected">Rejected</td>
+                <td>
+                    <select>
+                        <option>Rejected</option>
+                        <option>Approved</option>
+                        <option>Pending</option>
+                    </select>
+                </td>
+                <td>
+                    <textarea placeholder="Needs improvement"></textarea>
+                </td>
+                <td>
+                    <button class="btn">Update</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
